@@ -141,3 +141,4 @@ Then open your browser and navigate to: http://localhost:8001
 ---
 
 Happy installing and enjoy using E.L.S.S.A!
+# English-support
